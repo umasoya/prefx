@@ -1,2 +1,6 @@
 # prefx
-CLI tool for converting Japanese prefecture names and codes.
+
+日本の都道府県名と都道府県コードを相互変換できるシンプルなCLIツール
+
+## Usage
+
